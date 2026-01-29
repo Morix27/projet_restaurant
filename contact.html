@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Nous contacter</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" title="Acceuil">Acceuil</a></li>
+                <li><a href="africaine.html" title="Spécialités africaines">Spécialités africaines</a></li>
+                <li><a href="européenne.html" title="Spécialités européennes">Spécialités européennes</a></li>
+                <li><a href="dessert.html" title="Dessert">Dessert</a></li>
+                <li><a href="contact.html" title="Contact" class="active">Contact</a></li>
+            </ul>
+        </nav>
+        <img src="images/header_acceuil.png" alt="Restaurant le cordon bleu">
+    </header>
+    
+    <main>
+        <form action="contact.html">
+            <legend>Nous contacter</legend>
+            <div>
+                <label for="emailinput">Entrez votre e-mail:</label>
+                <input type="email" name="email" id="emailinput" placeholder="jeankoua@gmail.com" required>
+            </div>
+            <div>
+                <label for="nameinput">Votre nom:</label>
+                <input type="text" name="firstname" id="nameinput" required>
+            </div>
+            <div>
+                <label for="prenominput">Votre prénom:</label>
+                <input type="text" name="secondname" id="prenominput" required>
+            </div>
+            <div>
+                <label for="message">Message:</label>
+                <textarea name="Message" id="message" cols="30" rows="10" placeholder="Mettez votre message"></textarea>
+            </div>
+            <div>
+                <input type="submit" value="Envoyer">
+                <input type="reset" value="Annuler">
+            </div>
+        </form>
+
+        <div class="localisation">
+            <h2>Notre localisation</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15860.031370497549!2d2.2994501511003644!3d6.392988800000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x102357f9f60b797f%3A0x43d0f831e01dc1c9!2sBar%20Ahouandjo!5e0!3m2!1sfr!2sbj!4v1769603801227!5m2!1sfr!2sbj" width="1520" height="500" style="border: 0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        
+        <div style="text-align: center;">
+            <a href="index.html" class="back-link">Revenir à l'accueil</a>
+        </div>
+    </main>
+</body>
+</html>
+
